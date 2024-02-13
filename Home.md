@@ -80,7 +80,7 @@ recommendation engine.
 ***
 # Languages and Tools
 
-## Programming Languages and Frameworks
+## Programming Languages
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
@@ -119,6 +119,35 @@ recommendation engine.
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" title="Python" alt="Python" width="120" height="120"/>
       <br />Python
     </td>
+</table>
+
+## Frameworks
+
+<table style="width:100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td align="center" valign="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" title="React" alt="React" width="120" height="120"/>
+      <br />React
+    </td>
+    <td align="center" valign="center">
+      <img src="https://github.com/dhyey0011/my-app/assets/76675965/c60496b0-312b-49d0-bf86-ff81a8bcb0a6" title="Django" alt=NodeJS" width="120" height="120"/>
+      <br />Django
+    </td>
+   </tr>
+</table>
+
+## Libraries
+<table style="width:100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td align="center" valign="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" title="Tailwind CSS" alt=Tailwind CSS" width="120" height="120"/>
+      <br />Tailwind CSS
+    </td>
+    <td align="center" valign="center">
+      <img src="https://user-images.githubusercontent.com/25181517/189716630-fe6c084c-6c66-43af-aa49-64c8aea4a5c2.png" title="mui" alt="mui" width="120" height="120"/>
+      <br />Material UI
+    </td>
+</tr>
 </table>
 
 ## Algorithms
