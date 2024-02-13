@@ -96,12 +96,11 @@ recommendation engine.
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" title="JS" alt="JS" width="120" height="120"/>
       <br />JavaScript
     </td>
-    </tr>
-  <tr>
     <td align="center" valign="center">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" title="Python" alt="Python" width="120" height="120"/>
       <br />Python
     </td>
+    </tr>
 </table>
 
 ## Frameworks
