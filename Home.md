@@ -89,7 +89,7 @@ recommendation engine.
       <br />HTML5
     </td>
     <td align="center" valign="center">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" title="CSS" alt="CSS" width="120" height="120"/>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" title="CSS3" alt="CSS3" width="120" height="120"/>
       <br />CSS3
     </td>
     <td align="center" valign="center">
@@ -101,8 +101,8 @@ recommendation engine.
       <br />React
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/dhyey0011/my-app/assets/76675965/c60496b0-312b-49d0-bf86-ff81a8bcb0a6" title="NodeJS" alt=NodeJS" width="120" height="120"/>
-      <br />NodeJS
+      <img src="https://github.com/dhyey0011/my-app/assets/76675965/c60496b0-312b-49d0-bf86-ff81a8bcb0a6" title="Django" alt=NodeJS" width="120" height="120"/>
+      <br />Django
     </td>
     </tr>
 
@@ -112,14 +112,13 @@ recommendation engine.
       <br />Tailwind CSS
     </td>
     <td align="center" valign="center">
+      <img src="https://user-images.githubusercontent.com/25181517/189716630-fe6c084c-6c66-43af-aa49-64c8aea4a5c2.png" title="mui" alt="mui" width="120" height="120"/>
+      <br />Material UI
+    </td>
+    <td align="center" valign="center">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" title="Python" alt="Python" width="120" height="120"/>
       <br />Python
     </td>
-    <td align="center" valign="center">
-      <img src="https://nestjs.com/logo-small.ede75a6b.svg" title="NestJS" alt="NestJS" width="120" height="120"/>
-      <br />NestJS
-    </td>
-  </tr>
 </table>
 
 ## Algorithms
@@ -141,14 +140,6 @@ recommendation engine.
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-plain.svg" title="Firebase" alt="Firebase" width="120" height="120"/>
       <br />Firebase
     </td>
-    <td align="center" valign="center">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" title="AWS" alt="AWS" width="120" height="120"/>
-      <br />AWS
-    </td>
-    <td align="center" valign="center">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" title="Azure" alt="Azure" width="120" height="120"/>
-      <br />Azure
-    </td>
   </tr>
 </table>
 
@@ -156,10 +147,6 @@ recommendation engine.
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="center">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" title="Figma" alt="Figma" width="120" height="120"/>
-      <br />Figma
-    </td>
     <td align="center" valign="center">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" title="VSCode" alt="VSCode" width="120" height="120"/>
       <br />VSCode
@@ -169,8 +156,8 @@ recommendation engine.
       <br />Github
     </td>
     <td align="center" valign="center">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" title="Docker" alt="Docker" width="120" height="120"/>
-      <br />Docker
+      <img src="https://user-images.githubusercontent.com/25181517/183912952-83784e94-629d-4c34-a961-ae2ae795b662.png" title="Jira" alt="Jira" width="120" height="120"/>
+      <br />Jira
     </td>
   </tr>
 </table>
