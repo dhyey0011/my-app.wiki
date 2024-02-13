@@ -78,3 +78,126 @@ recommendation engine.
 
 
 ***
+# Languages and Tools
+
+## Programming Languages and Frameworks
+
+<table style="width:100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td align="center" valign="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" title="HTML5" alt="HTML5" width="120" height="120"/>
+      <br />HTML5
+    </td>
+    <td align="center" valign="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" title="CSS" alt="CSS" width="120" height="120"/>
+      <br />CSS
+    </td>
+    <td align="center" valign="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" title="JS" alt="JS" width="120" height="120"/>
+      <br />JavaScript
+    </td>
+    <td align="center" valign="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" title="React" alt="React" width="120" height="120"/>
+      <br />React
+    </td>
+    <td align="center" valign="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" title="NodeJS" alt=NodeJS" width="120" height="120"/>
+      <br />NodeJS
+    </td>
+    </tr>
+
+  <tr>
+    <td align="center" valign="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" title="Tailwind CSS" alt=Tailwind CSS" width="120" height="120"/>
+      <br />Tailwind CSS
+    </td>
+    <td align="center" valign="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" title="Python" alt="Python" width="120" height="120"/>
+      <br />Python
+    </td>
+    <td align="center" valign="center">
+      <img src="https://nestjs.com/logo-small.ede75a6b.svg" title="NestJS" alt="NestJS" width="120" height="120"/>
+      <br />NestJS
+    </td>
+  </tr>
+</table>
+
+## Algorithms
+
+<table style="width:100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td align="center" valign="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" title="TensorFlow" alt="TensorFlow" width="120" height="120"/>
+      <br />TensorFlow
+    </td>
+  </tr>
+</table>
+
+## Databases
+
+<table style="width:100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td align="center" valign="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-plain.svg" title="Firebase" alt="Firebase" width="120" height="120"/>
+      <br />Firebase
+    </td>
+    <td align="center" valign="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" title="AWS" alt="AWS" width="120" height="120"/>
+      <br />AWS
+    </td>
+    <td align="center" valign="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" title="Azure" alt="Azure" width="120" height="120"/>
+      <br />Azure
+    </td>
+  </tr>
+</table>
+
+## Tools
+
+<table style="width:100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td align="center" valign="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" title="Figma" alt="Figma" width="120" height="120"/>
+      <br />Figma
+    </td>
+    <td align="center" valign="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" title="VSCode" alt="VSCode" width="120" height="120"/>
+      <br />VSCode
+    </td>
+    <td align="center" valign="center">
+      <img src="https://raw.githubusercontent.com/BrewingTechnologies/QuickLearning/main/Languages%20and%20Tools/github.jpg" title="Github" alt="Github" width="120" height="120"/>
+      <br />Github
+    </td>
+    <td align="center" valign="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" title="Docker" alt="Docker" width="120" height="120"/>
+      <br />Docker
+    </td>
+  </tr>
+</table>
+ 
+***
+
+# CS691 - Spring 2024 Deliverables
+
+## Presentations (Sprint Reviews)
+
+### Sprint 1
+
+1. [Watch Deliverable 1 Presentation Video]() | [Click here to download mp4 File]() 
+<br />1a. [View Deliverable 1 Presentation Slides as PDF](https://www.youtube.com)
+<br />1b. <a id="raw-url" href="" >Download Deliverable 1 Presentation Slides as PowerPoint</a>
+
+ 
+## Sprint Burndown Charts and Completed Tasks
+
+1. [Sprint 1 Burndown and Completed Tasks]()
+
+## Retrospectives
+
+1. [Sprint 1 Retrospective 1]() 
+
+## Team Working Agreement
+
+[Team Working Agreement as PDF]() | <a id="raw-url" href="">Download Team Working Agreement as Word Document</a>
+
+***
