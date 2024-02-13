@@ -90,7 +90,7 @@ recommendation engine.
     </td>
     <td align="center" valign="center">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" title="CSS" alt="CSS" width="120" height="120"/>
-      <br />CSS
+      <br />CSS3
     </td>
     <td align="center" valign="center">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" title="JS" alt="JS" width="120" height="120"/>
@@ -101,7 +101,7 @@ recommendation engine.
       <br />React
     </td>
     <td align="center" valign="center">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" title="NodeJS" alt=NodeJS" width="120" height="120"/>
+      <img src="https://github.com/dhyey0011/my-app/assets/76675965/c60496b0-312b-49d0-bf86-ff81a8bcb0a6" title="NodeJS" alt=NodeJS" width="120" height="120"/>
       <br />NodeJS
     </td>
     </tr>
